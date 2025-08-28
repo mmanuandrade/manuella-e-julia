@@ -1,0 +1,6 @@
+#quadro{
+  border: 1px solid #000;
+  background: rgb(115, 122, 191);
+  display: block;
+  margin: 0 auto;
+}
